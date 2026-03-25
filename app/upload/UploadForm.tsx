@@ -63,7 +63,7 @@ export default function UploadForm() {
   }
 
   return (
-    <div className="bg-white rounded-xl border border-gray-200 p-6 max-w-md">
+    <div className="bg-white rounded-xl border border-gray-200 p-4 sm:p-6 w-full max-w-md">
       <div className="space-y-4">
         <div>
           <label className="block text-sm font-medium mb-1">CSV File</label>

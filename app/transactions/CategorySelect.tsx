@@ -40,7 +40,7 @@ export default function CategorySelect({
       <select
         value={value}
         onChange={handleChange}
-        className="border border-gray-200 rounded px-2 py-1 text-xs bg-white focus:outline-none focus:ring-1 focus:ring-blue-400"
+        className="border border-gray-200 rounded px-2 py-1.5 text-xs bg-white focus:outline-none focus:ring-1 focus:ring-blue-400 min-w-[120px]"
       >
         {CATEGORIES.map((c) => (
           <option key={c} value={c}>{c}</option>
